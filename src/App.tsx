@@ -440,9 +440,15 @@ type MobileTab = 'overview' | 'wallet' | 'charts' | 'markets';
         <div className="mx-auto flex max-w-[1440px] items-center justify-between gap-4 px-4 py-3.5 sm:px-6 md:gap-8">
           <a
             href="#ozet"
-            className="font-display text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap shrink-0 dark:text-white"
+            className="inline-flex items-center gap-2.5 font-display text-lg font-extrabold tracking-tight text-slate-900 whitespace-nowrap shrink-0 dark:text-white"
           >
-            Varlık Pusula
+            <img
+              src="/pwa-192x192.png"
+              alt="Varlık Pusula"
+              className="h-8 w-8 rounded-lg object-cover shadow-xs"
+              referrerPolicy="no-referrer"
+            />
+            <span>Varlık Pusula</span>
           </a>
 
           <nav className="hidden items-center gap-5 text-sm font-medium text-slate-600 md:flex lg:gap-7 dark:text-slate-300">
