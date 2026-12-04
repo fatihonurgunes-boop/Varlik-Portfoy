@@ -1,0 +1,6 @@
+{
+  "name": "VarlıkPusula",
+  "description": "BIST hisseleri, döviz kurları, tüm altın çeşitleri ve gümüş için canlı piyasa verili portföy ve maliyet takip uygulaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
